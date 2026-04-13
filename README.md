@@ -1,2 +1,2 @@
 # PUZZLE-FOR-KIDS
-TO arrange the numbers in 15 numbers 
+To arrange the numbers in 15 numbers 
